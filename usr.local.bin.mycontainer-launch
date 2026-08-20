@@ -1,0 +1,10 @@
+#include <tunables/global>
+
+/usr/local/bin/mycontainer-launch flags=(unconfined) {
+  #include <abstractions/base>
+
+  userns,
+
+  /usr/local/bin/mycontainer-launch r,
+  /bin/bash rix,
+}

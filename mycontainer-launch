@@ -1,0 +1,2 @@
+#!/bin/bash
+exec unshare --user --map-root-user --pid --fork --mount-proc --mount --uts --ipc bash
